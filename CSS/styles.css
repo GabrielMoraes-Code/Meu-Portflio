@@ -1,0 +1,97 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-image: url('../IMG/fundoSite.jpg');
+  background-size: 100%;
+  color: #333;
+  overflow-y: auto;
+  max-height: 100vg;
+}
+
+section{
+  background-color: white;
+  padding: 15px;
+  max-width: 800px;
+  text-align: left;
+  margin: 20px auto;
+  border-radius: 5px;
+}
+
+button{
+  background-color: #05001E;
+  color: white;
+  border: 0px;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: #60249D;
+}
+header {
+  padding: 10px
+}
+
+nav ul{
+list-style: none;
+display: flex;
+justify-content: center;
+padding: 0;
+}
+
+nav ul li{
+  margin: 0px 15px;
+}
+
+nav ul a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.list-projetos{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  
+}
+
+.projeto {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.projeto img{
+  width: 100%;
+  border-radius: 5px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px
+}
+
+#formcontato {
+  display: grid;
+  gap: 20px;
+}
+
+input, textarea {
+  padding: 5px 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  border-radius: 5px;
+  border: 1px solid #ced4da;
+}
+
+footer {
+  background-color: #5238AD;
+  color: white;
+}
+
